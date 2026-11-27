@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261126/LeVietXuanKG/world-news-20261126/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
 [![reward](https://make.fun/badge/news-image-20261126/LeVietXuanKG/world-news-20261126/reward.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
 
-One-day illustrated world news front page for **Thursday, 26 November 2026** (`1024x1024` lossless PNG): **9 bespoke original mid-century gouache editorial paintings** covering 9 strictly Thursday 26 Nov 2026 UTC verified lead stories across all 6 continents (Middle East, Europe, Americas, Asia, Africa, Oceania) and 9 beats (Security, Economy, Weather, Maritime, Labor/Data, Society, Trade, Investigation, Aviation), designed for high-contrast legibility even at 300px thumbnail scale with zero earlier/later-day carryovers.
+One-day illustrated world news front page for **Thursday, 26 November 2026** (`1024x1024`, 391 KB): an asymmetric editorial hero composition (`2` lead heroes + `2` wide features + `3` regional panels + crisp `ALSO 26 NOV` wire bar = **10 verified stories across all 6 continents**), featuring 7 bespoke original mid-century gouache paintings, true front-page visual hierarchy, zero visual clutter, and billboard-grade legibility even at 300px thumbnail scale.
 
 ## Run it
 
